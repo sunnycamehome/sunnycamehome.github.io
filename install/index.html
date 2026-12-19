@@ -165,7 +165,9 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 /* FAQ 하위 메뉴 (사장님 12-19) — 데스크톱은 FAQ 위에 올리면 아래로 펼쳐지고, 휴대폰 메뉴에서는 늘 펼쳐 둡니다 */
 .bar nav .dd{position:relative;display:flex;align-items:center}
 .bar nav .dd-m{position:absolute;top:100%;right:-18px;min-width:172px;padding:8px 0;display:none;flex-direction:column;
-  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+  background:rgba(255,255,255,.3);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08);
+  align-items:flex-end;text-align:right}
+/* ⭐ 2026-12-20 사장님 — 「우측 정렬하고 배경을 반투명(30%)하게 해서 뒤가 보이도록」. 휴대폰 메뉴는 아래 900px 규칙이 그대로 덮습니다 */
 .bar nav .dd:hover .dd-m,.bar nav .dd:focus-within .dd-m{display:flex}
 .bar nav .dd-m a{padding:9px 18px;color:var(--ink-2);font-weight:var(--fw-bold)}
 .bar nav .dd-m a:hover,.bar nav .dd-m a[aria-current]{color:var(--ink)}
@@ -179,7 +181,7 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
   .bar nav a{padding:14px var(--gutter);font-size:16px;color:var(--ink)}
   .bar.over nav a{color:var(--ink)}
   .bar nav .dd{flex-direction:column;align-items:stretch}
-  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none}
+  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none;align-items:stretch;text-align:left}
   .bar nav .dd-m a,.bar.over nav .dd-m a{padding:10px calc(var(--gutter) + 18px);font-size:15px;color:var(--ink-2)}
   .burger{display:block}
 }
@@ -593,12 +595,12 @@ main.faqset{padding-bottom:clamp(56px,7vw,96px)}
 <h2>1. 레일 설치</h2>
 <h3>스냅 자리를 표시합니다</h3>
 <p>커튼박스 천장에 스냅을 답니다. 가로 4.5m 창이면 간격을 두고 스냅 4개에서 6개를 답니다. 커튼박스가 없다면 천장에 같은 방법으로 답니다.</p>
-<figure style="max-width:966px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-02.jpg" alt="창 위 스냅 자리" loading="lazy" width="966" height="544"></figure>
+<figure><img src="../install/img/inst-02.jpg" alt="창 위 스냅 자리" loading="lazy" width="966" height="544"></figure>
 <p>정확한 시공을 위해 나사를 박을 자리를 먼저 점으로 표시합니다. 타공 위치는 벽에서 8~10cm 사이입니다. 써니케임홈은 10cm 자리를 고집합니다.</p>
-<figure style="max-width:966px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-03.jpg" alt="벽에서 10cm 되는 지점에 점을 찍습니다" loading="lazy" width="966" height="544"></figure>
+<figure><img src="../install/img/inst-03.jpg" alt="벽에서 10cm 되는 지점에 점을 찍습니다" loading="lazy" width="966" height="544"></figure>
 <p>유니슬렛 슬랫은 U자로 구부러져 레일에 걸립니다. 이 원단이 스냅 자리에서 뒤로 9cm 나옵니다. 그래서 10cm에 표시하면 원단 뒷면과 벽 사이에 1cm가 남습니다. 원단 뒷면이 벽에 닿으면 원단이 곧게 떨어지지 않습니다.</p>
 <p>벽면은 보통 좌우의 기울어짐이 다릅니다. 슬랫의 각도를 돌리거나 커튼을 열고 닫을 때, 10cm 자리가 벽면에 간섭받지 않을 확률이 가장 높습니다.</p>
-<figure style="max-width:1200px;margin-left:auto;margin-right:auto"><img src="../install/img/snap-10cm.png" alt="스냅 자리 — 벽에서 10cm, 원단이 뒤로 9cm, 벽과 1cm" loading="lazy" width="1200" height="700"></figure>
+<figure><img src="../install/img/snap-10cm.png" alt="스냅 자리 — 벽에서 10cm, 원단이 뒤로 9cm, 벽과 1cm" loading="lazy" width="1200" height="700"></figure>
 <p>창틀처럼 벽보다 앞으로 튀어나온 것이 있으면, 그 두께만큼 스냅 자리를 더 앞으로 옮깁니다.</p>
 <h3>스냅을 답니다</h3>
 <p>스냅을 천장에 대고, 표시한 점에 나사를 박습니다. 나사는 스냅 구멍의 끝부분에 박기를 권합니다.</p>
@@ -613,23 +615,29 @@ main.faqset{padding-bottom:clamp(56px,7vw,96px)}
 <div class="pair rr p3"><figure style="--r:1.5000"><img src="../install/img/inst-12.jpg" alt="레일 걸치기" loading="lazy" width="966" height="644"></figure><figure style="--r:1.5000"><img src="../install/img/inst-14.jpg" alt="레일 앞부분 누르기" loading="lazy" width="966" height="644"></figure><figure style="--r:1.5000"><img src="../install/img/inst-15.jpg" alt="단 레일" loading="lazy" width="966" height="644"></figure></div>
 <h2>2. 원단 조립</h2>
 <p>박스를 열면 원단이 둥근 롤로 말려 있습니다. 롤 가운데에 스냅과 커튼박스용 연장 브라켓이 들어 있습니다.</p>
-<figure style="max-width:530px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-01.jpg" alt="박스를 연 모습 — 롤로 말린 원단" loading="lazy" width="530" height="355"></figure>
-<p>1. 원단을 끝까지 풉니다.</p>
-<p>2. 흰색 부직포가 제대로 붙어 있는지, 행거가 제대로 붙어 있는지 확인합니다. 슬랫 한 장에 행거가 두 개 붙어 있습니다.</p>
+<figure><img src="../install/img/inst-01.jpg" alt="박스를 연 모습 — 롤로 말린 원단" loading="lazy" width="530" height="355"></figure>
+<h3>원단을 풀고 행거를 확인합니다</h3>
+<p>원단을 끝까지 풉니다. 흰색 부직포가 제대로 붙어 있는지, 행거가 제대로 붙어 있는지 확인합니다. 슬랫 한 장에 행거가 두 개 붙어 있습니다.</p>
 <div class="pair rr"><figure style="--r:1.6491"><img src="../install/img/inst-17.jpg" alt="원단 풀기" loading="lazy" width="564" height="342"></figure><figure style="--r:1.6491"><img src="../install/img/inst-18.jpg" alt="부직포와 행거 확인" loading="lazy" width="564" height="342"></figure></div>
-<p>3. 원단을 반으로 접으면서 원단과 원단을 포갭니다.</p>
+<h3>원단을 포갭니다</h3>
+<p>원단을 반으로 접으면서 원단과 원단을 포갭니다.</p>
 <div class="pair rr"><figure style="--r:1.5993"><img src="../install/img/inst-19.jpg" alt="원단을 반으로 접기" loading="lazy" width="966" height="604"></figure><figure style="--r:1.6491"><img src="../install/img/inst-20.jpg" alt="원단 포개기" loading="lazy" width="564" height="342"></figure></div>
-<p>4. 서로 다른 원단의 마주 보는 행거를 구멍에 맞추어, 「딸깍」 소리가 나도록 끼웁니다. 원단이 행거에 찝히지 않도록 행거 옆 원단을 정리하면서 조립합니다.</p>
+<h3>행거를 끼웁니다</h3>
+<p>서로 다른 원단의 마주 보는 행거를 구멍에 맞추어, 「딸깍」 소리가 나도록 끼웁니다. 원단이 행거에 찝히지 않도록 행거 옆 원단을 정리하면서 조립합니다.</p>
 <div class="pair rr"><figure style="--r:1.6491"><img src="../install/img/inst-21.jpg" alt="행거 끼우기" loading="lazy" width="564" height="342"></figure><figure style="--r:1.6491"><img src="../install/img/inst-22.jpg" alt="행거 옆 원단 정리" loading="lazy" width="564" height="342"></figure></div>
-<p>5. 나머지 원단도 같은 순서로 조립합니다. 이때 원단 아래쪽이 엉키는 것은 신경 쓰지 않으셔도 됩니다.</p>
-<figure style="max-width:564px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-23.jpg" alt="조립을 마친 원단" loading="lazy" width="564" height="342"></figure>
+<h3>나머지 원단을 조립합니다</h3>
+<p>나머지 원단도 같은 순서로 조립합니다. 이때 원단 아래쪽이 엉키는 것은 신경 쓰지 않으셔도 됩니다.</p>
+<figure><img src="../install/img/inst-23.jpg" alt="조립을 마친 원단" loading="lazy" width="564" height="342"></figure>
 <h2>3. 레일에 걸기</h2>
+<h3>원단을 어깨에 걸칩니다</h3>
 <p>조립을 마친 원단을 어깨에 걸칩니다. 이때 망사 부분은 절대 잡지 않습니다.</p>
-<figure style="max-width:564px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-24.jpg" alt="원단을 어깨에 걸치기" loading="lazy" width="564" height="342"></figure>
+<figure><img src="../install/img/inst-24.jpg" alt="원단을 어깨에 걸치기" loading="lazy" width="564" height="342"></figure>
+<h3>행거를 레일에 꽂습니다</h3>
 <p>행거를 레일 핀의 홈에 맞추고, 적당한 힘으로 밀어 올려 꽂습니다. 행거를 차례대로 꽂아 나갑니다.</p>
 <div class="pair rr p3"><figure style="--r:1.6491"><img src="../install/img/inst-25.jpg" alt="행거를 레일 핀의 홈에 맞추기" loading="lazy" width="564" height="342"></figure><figure style="--r:1.0000"><img src="../install/img/inst-26.jpg" alt="레일에 꽂힌 행거" loading="lazy" width="966" height="966"></figure><figure style="--r:1.6491"><img src="../install/img/inst-27.jpg" alt="차례대로 꽂기" loading="lazy" width="564" height="342"></figure></div>
+<h3>원단을 정리합니다</h3>
 <p>다 걸고 나면 원단을 정리합니다.</p>
-<figure style="max-width:564px;margin-left:auto;margin-right:auto"><img src="../install/img/inst-28.jpg" alt="시공을 마친 유니슬렛" loading="lazy" width="564" height="342"></figure>
+<figure><img src="../install/img/inst-28.jpg" alt="시공을 마친 유니슬렛" loading="lazy" width="564" height="342"></figure>
 <p>설치하시다가 궁금한 점이 생기면 010-9667-5130으로 연락 주세요. 창을 재는 법은 <a href="https://sunnycamehome.com/measure/" rel="noopener">실측 방법 안내</a>에 그림으로 정리해 두었습니다.</p>
 </div></main><section class="cta"><div class="wrap">
   <div class="eyebrow" style="color:inherit;opacity:.5">Contact</div>

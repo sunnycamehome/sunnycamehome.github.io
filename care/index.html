@@ -165,7 +165,9 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 /* FAQ 하위 메뉴 (사장님 12-19) — 데스크톱은 FAQ 위에 올리면 아래로 펼쳐지고, 휴대폰 메뉴에서는 늘 펼쳐 둡니다 */
 .bar nav .dd{position:relative;display:flex;align-items:center}
 .bar nav .dd-m{position:absolute;top:100%;right:-18px;min-width:172px;padding:8px 0;display:none;flex-direction:column;
-  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+  background:rgba(255,255,255,.3);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08);
+  align-items:flex-end;text-align:right}
+/* ⭐ 2026-12-20 사장님 — 「우측 정렬하고 배경을 반투명(30%)하게 해서 뒤가 보이도록」. 휴대폰 메뉴는 아래 900px 규칙이 그대로 덮습니다 */
 .bar nav .dd:hover .dd-m,.bar nav .dd:focus-within .dd-m{display:flex}
 .bar nav .dd-m a{padding:9px 18px;color:var(--ink-2);font-weight:var(--fw-bold)}
 .bar nav .dd-m a:hover,.bar nav .dd-m a[aria-current]{color:var(--ink)}
@@ -179,7 +181,7 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
   .bar nav a{padding:14px var(--gutter);font-size:16px;color:var(--ink)}
   .bar.over nav a{color:var(--ink)}
   .bar nav .dd{flex-direction:column;align-items:stretch}
-  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none}
+  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none;align-items:stretch;text-align:left}
   .bar nav .dd-m a,.bar.over nav .dd-m a{padding:10px calc(var(--gutter) + 18px);font-size:15px;color:var(--ink-2)}
   .burger{display:block}
 }
@@ -601,21 +603,21 @@ main.faqset{padding-bottom:clamp(56px,7vw,96px)}
 <h3>1. 커튼레일에서 슬랫을 분리합니다</h3>
 <p>손에 힘을 빼고, 슬랫 위쪽의 플라스틱 부분을 살짝 들어 올립니다. 그 상태에서 집게의 긴 쪽 방향으로 꺾어 주면 쏙 빠집니다. 힘을 주지 않는 것이 요령입니다.</p>
 <p>이어서 슬랫끼리 연결된 부분을 분리합니다. 커튼 뒤쪽 원단을 좌우로 벌려 주면 됩니다.</p>
-<figure style="max-width:680px;margin-left:auto;margin-right:auto"><img src="../care/img/care-01-detach.jpg" alt="슬랫을 레일에서 분리" loading="lazy" width="743" height="743"></figure>
+<figure><img src="../care/img/care-01-detach.jpg" alt="슬랫을 레일에서 분리" loading="lazy" width="743" height="743"></figure>
 <h3>2. 욕조에서 손세탁하거나, 세탁기로 세탁합니다</h3>
 <p>욕조에서 하실 때는 미지근한 물을 받고 중성세제를 한 컵 정도 풉니다. 분리한 슬랫을 약 20분 담가 둔 뒤, 샤워호스로 남아 있는 세제와 때를 씻어 냅니다.</p>
 <div class="pair rr p3"><figure style="--r:1.3339"><img src="../care/img/care-02-lukewarm-water.jpg" alt="욕조에 받은 미지근한 물" loading="lazy" width="743" height="557"></figure><figure style="--r:1.3339"><img src="../care/img/care-03-neutral-detergent.jpg" alt="중성세제" loading="lazy" width="743" height="557"></figure><figure style="--r:1.6772"><img src="../care/img/care-04-soak.jpg" alt="슬랫을 물에 담가 둔 모습" loading="lazy" width="743" height="443"></figure></div>
 <p>세탁기로 돌리실 때는 울세탁 약 모드로 세탁과 탈수를 합니다.</p>
 <h3>3. 다시 조립해 레일에 걸고 자연건조합니다</h3>
 <p>슬랫을 다시 연결하고, 커튼레일에 걸어 그대로 자연건조합니다.</p>
-<figure style="max-width:600px;margin-left:auto;margin-right:auto"><img src="../care/img/care-05-air-dry.jpg" alt="다시 걸어 자연건조" loading="lazy" width="743" height="991"></figure>
+<figure><img src="../care/img/care-05-air-dry.jpg" alt="다시 걸어 자연건조" loading="lazy" width="743" height="991"></figure>
 <h2>세탁할 때 하지 않는 것</h2>
 <p>일반 세탁세제나 표백제는 쓰지 않고 중성세제를 씁니다. 뜨거운 물이 아니라 미지근한 물로 합니다. 건조기나 직사광선이 아니라 자연건조입니다.</p>
 <h2>한 장만 빼서 세탁하고, 한 장만 바꿉니다</h2>
 <p>전체를 떼지 않으셔도 됩니다. 아래쪽 한 장에 얼룩이 생겼다면 그 한 장만 분리해 세탁하거나 교체합니다. 슬랫을 한 장씩 걸어 연결하는 이 구조가 유니슬렛의 등록특허입니다.</p>
 <h2>제조사의 클리닝 서비스도 있습니다</h2>
 <p>직접 세탁하기 어려우시면 제조사의 클리닝 서비스를 이용하실 수 있습니다. 이사로 이전 설치를 하실 때도 원단을 클리닝하고 다림질해 새 집에 시공합니다.<br>세탁하시다가 궁금한 점이 생기면 010-9667-5130으로 연락 주세요.</p>
-<figure style="max-width:600px;margin-left:auto;margin-right:auto"><img src="../care/img/care-card.jpg" alt="유니슬렛 청소와 세탁 한눈에 보기" loading="lazy" width="1080" height="1620"></figure>
+<figure><img src="../care/img/care-card.jpg" alt="유니슬렛 청소와 세탁 한눈에 보기" loading="lazy" width="1080" height="1620"></figure>
 </div></main><section class="cta"><div class="wrap">
   <div class="eyebrow" style="color:inherit;opacity:.5">Contact</div>
   <h2 style="margin-top:14px">실측 &amp; 시공 상담</h2><p>실측은 사장이 직접 나갑니다. 창을 보고, 커튼박스를 재고, 되는 것과 안 되는 것을 말씀드립니다.</p>

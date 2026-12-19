@@ -165,7 +165,9 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 /* FAQ 하위 메뉴 (사장님 12-19) — 데스크톱은 FAQ 위에 올리면 아래로 펼쳐지고, 휴대폰 메뉴에서는 늘 펼쳐 둡니다 */
 .bar nav .dd{position:relative;display:flex;align-items:center}
 .bar nav .dd-m{position:absolute;top:100%;right:-18px;min-width:172px;padding:8px 0;display:none;flex-direction:column;
-  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+  background:rgba(255,255,255,.3);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:0 10px 28px rgba(0,0,0,.08);
+  align-items:flex-end;text-align:right}
+/* ⭐ 2026-12-20 사장님 — 「우측 정렬하고 배경을 반투명(30%)하게 해서 뒤가 보이도록」. 휴대폰 메뉴는 아래 900px 규칙이 그대로 덮습니다 */
 .bar nav .dd:hover .dd-m,.bar nav .dd:focus-within .dd-m{display:flex}
 .bar nav .dd-m a{padding:9px 18px;color:var(--ink-2);font-weight:var(--fw-bold)}
 .bar nav .dd-m a:hover,.bar nav .dd-m a[aria-current]{color:var(--ink)}
@@ -179,7 +181,7 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
   .bar nav a{padding:14px var(--gutter);font-size:16px;color:var(--ink)}
   .bar.over nav a{color:var(--ink)}
   .bar nav .dd{flex-direction:column;align-items:stretch}
-  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none}
+  .bar nav .dd-m{position:static;display:flex;min-width:0;padding:0 0 6px;background:none;border:0;box-shadow:none;align-items:stretch;text-align:left}
   .bar nav .dd-m a,.bar.over nav .dd-m a{padding:10px calc(var(--gutter) + 18px);font-size:15px;color:var(--ink-2)}
   .burger{display:block}
 }
