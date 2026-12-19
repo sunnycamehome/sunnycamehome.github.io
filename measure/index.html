@@ -487,6 +487,16 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 /* ⭐ 2026-09-07 사장님 — 「/unislat/ 이 문구를 센터 정렬로」.
    쪽 머릿글(lead)만 가운데로 세웁니다. 쪽 데이터에 «머리가운데: true» 를 두면 붙습니다.
    본문(h2 아래 글)은 그대로 왼쪽입니다 — 읽는 글이라 가운데로 세우지 않습니다. */
+/* ⭐ 2026-12-20 사장님 — FAQ 묶음(FAQ 모음 · 세탁 및 청소 · 실측 방법 · 시공 방법).
+   「소제목과 본문의 폰트가 너무 차이가 커. 소제목을 줄이고」
+   「제목과 소제목 간에 사이즈를 확실하게 구분해주고, 제목 들어간 부분은 모두 중앙정렬」
+   「마지막 본문과 하단 바 사이에 한칸 띄어」. 다른 쪽(사례 낱장·Unislat·견적)은 그대로입니다. */
+main.faqset{padding-bottom:clamp(56px,7vw,96px)}
+.faqset .art-hd h1{font-size:clamp(27px,3.3vw,38px)}
+.faqset .prose h2,.faqset .faq-g h2{font-size:clamp(20px,1.9vw,23px);text-align:center;letter-spacing:var(--ls-h3)}
+.faqset .prose h2{margin-top:48px}
+.faqset .prose h3{font-size:18px;text-align:center}
+.faqset .qa h3{font-size:18px}
 .pglead.mid p{text-align:center}
 @media (max-width:600px){.pglead.mid p{text-align:left}}
 .prose ul,.prose ol{margin-top:var(--space-14);padding-left:22px}
@@ -526,6 +536,11 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 .prose .pair figure{margin:0}
 .prose .pair.p3{grid-template-columns:1fr 1fr 1fr}
 @media(max-width:700px){.prose .pair{grid-template-columns:1fr}.prose .pair.p3{grid-template-columns:1fr 1fr}}
+/* ⭐ 2026-12-20 — 세탁·시공 쪽 사진 줄. 낱장(.flow .pair)처럼 --r(가로÷세로)만큼 너비를 나눠
+   한 줄의 높이를 맞춥니다. 칸을 똑같이 나누면 비율이 다른 사진끼리 높이가 어긋났습니다. */
+.prose .pair.rr{display:flex;align-items:flex-start}
+.prose .pair.rr figure{flex:var(--r,1) 1 0%;min-width:0}
+@media(max-width:700px){.prose .pair.rr{flex-direction:column}.prose .pair.rr figure{flex:none;width:100%}}
 .prose .vid{margin-top:var(--space-16)}
 
 /* ══ 문의 띠 ══ */
@@ -567,7 +582,7 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
   <button class="burger" aria-label="메뉴" aria-expanded="false">☰</button>
   <nav><a href="../reference/">Reference</a><a href="../visualize/">Visualize</a><a href="../unislat/">Unislat</a><a href="../contact/">견적&amp;문의</a><span class="dd"><a href="../faq/" aria-current=page>FAQ</a><span class="dd-m"><a href="../faq/">FAQ 모음</a><a href="../care/">세탁 및 청소</a><a href="../measure/" aria-current=page>실측 방법</a><a href="../install/">시공 방법</a></span></span></nav>
 </div></header>
-<main class="wrap narrow case">
+<main class="wrap narrow case faqset">
 <div class="art-hd"><div class="eyebrow">Measure</div>
   <h1>실측 방법 안내</h1></div>
 <div class="prose">
