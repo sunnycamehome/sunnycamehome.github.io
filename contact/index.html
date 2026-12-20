@@ -492,13 +492,19 @@ h1,h2,h3,h4{word-break:keep-all;overflow-wrap:anywhere}
 /* ⭐ 2026-12-20 사장님 — FAQ 묶음(FAQ 모음 · 세탁 및 청소 · 실측 방법 · 시공 방법).
    「소제목과 본문의 폰트가 너무 차이가 커. 소제목을 줄이고」
    「제목과 소제목 간에 사이즈를 확실하게 구분해주고, 제목 들어간 부분은 모두 중앙정렬」
-   「마지막 본문과 하단 바 사이에 한칸 띄어」. 다른 쪽(사례 낱장·Unislat·견적)은 그대로입니다. */
+   「마지막 본문과 하단 바 사이에 한칸 띄어」.
+   ⭐ 같은 날 「오늘 faq 수정한 것처럼 unislat 과 견적&문의도 수정하고, 사이트 스타일로 적용해줘.
+   레퍼런스와 비주얼라이즈는 제외」 — 이제 글쪽(FAQ 묶음 넷 · Unislat · 견적&문의)의 꼴입니다.
+   사례 낱장(/reference/…) · Visualize 에는 붙이지 않습니다. */
 main.faqset{padding-bottom:clamp(56px,7vw,96px)}
 .faqset .art-hd h1{font-size:clamp(27px,3.3vw,38px)}
 .faqset .prose h2,.faqset .faq-g h2{font-size:clamp(20px,1.9vw,23px);text-align:center;letter-spacing:var(--ls-h3)}
 .faqset .prose h2{margin-top:48px}
 .faqset .prose h3{font-size:18px;text-align:center}
 .faqset .qa h3{font-size:18px}
+/* 견적&문의 계산기 아래 「진행 절차」 도 글쪽 소제목과 같게 — 크기 · 가운데 · 밑줄 (12-20) */
+.faqset .est-steps h2{font-size:clamp(20px,1.9vw,23px);text-align:center;letter-spacing:var(--ls-h3);
+  line-height:1.3;padding-bottom:var(--space-10);border-bottom:1px solid var(--line);margin-bottom:6px}
 .pglead.mid p{text-align:center}
 @media (max-width:600px){.pglead.mid p{text-align:left}}
 .prose ul,.prose ol{margin-top:var(--space-14);padding-left:22px}
@@ -672,7 +678,7 @@ main.faqset{padding-bottom:clamp(56px,7vw,96px)}
   <button class="burger" aria-label="메뉴" aria-expanded="false">☰</button>
   <nav><a href="../reference/">Reference</a><a href="../visualize/">Visualize</a><a href="../unislat/">Unislat</a><a href="../contact/" aria-current=page>견적&amp;문의</a><span class="dd"><a href="../faq/">FAQ</a><span class="dd-m"><a href="../faq/">FAQ 모음</a><a href="../care/">세탁 및 청소</a><a href="../measure/">실측 방법</a><a href="../install/">시공 방법</a></span></span></nav>
 </div></header>
-<main class="wrap narrow case" style="padding-top:34px;padding-bottom:60px">
+<main class="wrap narrow case faqset" style="padding-top:34px">
 <div class="art-hd"><div class="eyebrow">Contact</div>
   <h1>유니슬렛 예상 견적</h1><p class="sub">설치하고자 하는 창문의 가로/세로 길이를 입력해보시면 예상 가격을 알 수 있습니다.</p></div>
 <div class="est">
