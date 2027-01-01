@@ -639,7 +639,9 @@ main.faqset{padding-bottom:clamp(56px,7vw,96px)}
 .est-steps h2{font-family:var(--font-display);font-size:var(--fs-h2-prose);letter-spacing:var(--ls-h1);line-height:var(--lh-head);color:var(--ink);font-weight:600;margin:14px 0 0}
 .est-steps p{margin:12px 0 0}
 .est-steps p.lead{margin-top:8px;color:var(--ink)}
-.est-steps ol{margin-top:14px}
+/* 2027-01-01 사장님 「1과 2 사이를 1칸 띄어줘」 — 한 줄만큼. 아래 안내 문장도 같은 간격 */
+.est-steps ol{margin-top:14px;gap:28px}
+.est-steps ol + p{margin-top:28px}
 .est-out{margin-top:32px;border-top:2px solid var(--ink);padding-top:22px}
 .est-line{display:flex;justify-content:space-between;gap:16px;padding:11px 0;
   border-bottom:1px solid var(--line-soft);font-size:var(--fs-body-sm);align-items:baseline}
